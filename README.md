@@ -1,8 +1,8 @@
 # The Funniest Thing Your Washing Machine Would Say
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node 22+](https://img.shields.io/badge/node-%3E%3D22.18-green.svg)](https://nodejs.org/)
+[![make.fun](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
+[![Rank](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/gemarizkyu/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3-entry/rank.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
+[![Reward](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/gemarizkyu/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3-entry/reward.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
 
 A tiny deterministic TypeScript program for the make.fun
 "The Funniest Thing Your Washing Machine Would Say" competition. It writes
@@ -39,3 +39,5 @@ punchline lands on the one word the owner uses to dismiss it.
 ## License
 
 MIT — see `LICENSE`.
+
+<sub>Entered on [make.fun](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3?ref=yyra59b6)</sub>
